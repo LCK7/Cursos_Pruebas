@@ -6,14 +6,19 @@ use Illuminate\Http\Request;
 
 class CursoController extends Controller
 {
+    public function index()
+    {
+        return view('cursos.index');
+    }
 
-    public function index(){
-        return "Bienvenido a la pagina de cursos";
+    public function create()
+    {
+        return view('cursos.create');
     }
-    public function create(){
-        return "Aqui podras crear nuevos cursos";        
-    }
-    public function show($curso){
-        return "Bienvenido a la pagina del curso: $curso";
+
+    public function show($curso)
+    {
+        return view('cursos.show', compact('curso'));
     }
 }
+
